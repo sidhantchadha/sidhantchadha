@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Sidhant Chadha, Senior iOS Engineer at T-Mobile">
+  <defs>
+    <radialGradient id="glow" cx="82%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#c9a35c" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#c9a35c" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#c9a35c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c9a35c"/>
+      <stop offset="100%" stop-color="#c9a35c" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="340" fill="#0a0a0b"/>
+  <rect width="1200" height="340" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="1199" height="339" fill="none" stroke="#232327"/>
+
+  <!-- aperture motif -->
+  <g fill="none" stroke="#2b2b30" stroke-width="1">
+    <circle cx="1015" cy="170" r="128"/>
+    <circle cx="1015" cy="170" r="90"/>
+    <circle cx="1015" cy="170" r="52"/>
+  </g>
+  <circle cx="1015" cy="170" r="90" fill="none" stroke="#c9a35c" stroke-width="1.5"
+          stroke-dasharray="140 426" stroke-linecap="round" opacity="0.85"
+          transform="rotate(-90 1015 170)">
+    <animateTransform attributeName="transform" type="rotate"
+                      from="-90 1015 170" to="270 1015 170"
+                      dur="24s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1015" cy="170" r="4" fill="#c9a35c"/>
+
+  <text x="72" y="94" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif"
+        font-size="15" font-weight="600" letter-spacing="4.5" fill="#c9a35c">iOS PLATFORM ENGINEERING</text>
+
+  <text x="70" y="182" font-family="-apple-system, 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif"
+        font-size="86" font-weight="650" letter-spacing="-1.5" fill="#f5f2ea">Sidhant Chadha</text>
+
+  <text x="72" y="232" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif"
+        font-size="24" font-weight="400" fill="#a8a29a">Senior iOS Engineer, T-Mobile. Author of a book on CoreML and Vision.</text>
+
+  <rect x="72" y="262" width="150" height="3" rx="1.5" fill="url(#accentLine)">
+    <animate attributeName="width" values="150;240;150" dur="7s" repeatCount="indefinite"/>
+  </rect>
+</svg>
