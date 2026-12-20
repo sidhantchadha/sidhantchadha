@@ -19,17 +19,66 @@ Currently building VectorStudio, a compiler co-pilot for iOS, in private.
 
 ## Featured work
 
-| Project | What it is |
-| --- | --- |
-| [QuickLookIPA](https://github.com/sidhantchadha/QuickLookIPA) ★ 14 | macOS SwiftUI app to preview, inspect, analyze, and resign .ipa files directly in Finder. |
-| [CoreMLBench](https://github.com/sidhantchadha/CoreMLBench) | Core ML benchmarking across Neural Engine, GPU, and CPU, with seeded inputs, percentiles, and reports you can commit next to the model. |
-| [HangWatch](https://github.com/sidhantchadha/HangWatch) | Main-thread stall detector for iOS: early warning, breadcrumbs instead of fake stacks, signposts, frame pacing, and a SwiftUI debug HUD. |
-| [ProvisionKit](https://github.com/sidhantchadha/ProvisionKit) | Inspect, diff, and expiry-check provisioning profiles from the command line and from Swift, with CI-friendly exit codes. |
-| [IPASigner](https://github.com/sidhantchadha/IPASigner) ★ 3 | Native macOS app to re-sign IPA files with new provisioning profiles and certificates. |
-| [Klyria](https://apps.apple.com/us/app/klyria/id6753103565) | My clipboard app for iPhone and iPad, shipped on the App Store. |
+Choose a project to explore its focus.
 
-<p align="center">
-  <a href="https://apps.apple.com/us/app/klyria/id6753103565">Klyria on the App Store</a>
-  &nbsp;·&nbsp;
-  <a href="https://apps.apple.com/us/app/t-life/id1111876388">T-Life on the App Store</a>
-</p>
+### Platform & developer tools
+
+<details>
+  <summary><strong>QuickLookIPA</strong> ★ 14 · IPA inspection in Finder</summary>
+
+A macOS SwiftUI app to preview, inspect, analyze, and resign .ipa files directly in Finder.
+
+[Explore QuickLookIPA](https://github.com/sidhantchadha/QuickLookIPA)
+
+</details>
+
+<details>
+  <summary><strong>HangWatch</strong> · Main-thread stall detection</summary>
+
+  An iOS stall detector with early warning, breadcrumbs instead of fake stacks, signposts, frame pacing, and a SwiftUI debug HUD.
+
+  [Explore HangWatch](https://github.com/sidhantchadha/HangWatch)
+
+  </details>
+
+  <details>
+<summary><strong>ProvisionKit</strong> · Provisioning profile checks</summary>
+
+Inspect, diff, and expiry-check provisioning profiles from the command line and from Swift, with CI-friendly exit codes.
+
+[Explore ProvisionKit](https://github.com/sidhantchadha/ProvisionKit)
+
+</details>
+
+<details>
+<summary><strong>IPASigner</strong> ★ 3 · Re-sign IPAs on macOS</summary>
+
+A native macOS app to re-sign IPA files with new provisioning profiles and certificates.
+
+[Explore IPASigner](https://github.com/sidhantchadha/IPASigner)
+
+</details>
+
+### On-device machine learning
+
+<details>
+<summary><strong>CoreMLBench</strong> · Benchmark Core ML</summary>
+
+Benchmark across Neural Engine, GPU, and CPU with seeded inputs, percentiles, and reports you can commit next to the model.
+
+[Explore CoreMLBench](https://github.com/sidhantchadha/CoreMLBench)
+
+</details>
+
+### Shipped apps
+
+<details>
+<summary><strong>Klyria</strong> · Clipboard for iPhone & iPad</summary>
+
+My clipboard app for iPhone and iPad, shipped on the App Store.
+
+[Klyria on the App Store](https://apps.apple.com/us/app/klyria/id6753103565)
+
+</details>
+
+[T-Life on the App Store](https://apps.apple.com/us/app/t-life/id1111876388)
