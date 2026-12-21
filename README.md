@@ -81,4 +81,3 @@ My clipboard app for iPhone and iPad, shipped on the App Store.
 
 </details>
 
-[T-Life on the App Store](https://apps.apple.com/us/app/t-life/id1111876388)
