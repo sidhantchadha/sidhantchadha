@@ -75,7 +75,7 @@ Benchmark across Neural Engine, GPU, and CPU with seeded inputs, percentiles, an
 <details>
 <summary><strong>FluxPress</strong> · Physics arcade game for iPhone</summary>
 
-Time each hammer strike to split bouncing balls in two. Charge Overdrive to split them in four, then chase a faster finish or a lower strike count.
+Time each hammer strike to split bouncing balls. Build a streak, hold for slow motion, and race to 64, 512 or 4,096.
 
 [FluxPress on the App Store](https://apps.apple.com/us/app/fluxpress/id6849710394)
 
@@ -93,7 +93,7 @@ Draw strings to keep fireflies in the air. Each bounce adds a note to a four-bea
 <details>
 <summary><strong>Klyria</strong> · Clipboard for iPhone & iPad</summary>
 
-My clipboard app for iPhone and iPad, shipped on the App Store.
+Save text, links and images for later. In version 1.1, Paste Sets let you fill out a form one field at a time and pick up where you left off.
 
 [Klyria on the App Store](https://apps.apple.com/us/app/klyria/id6753103565)
 
