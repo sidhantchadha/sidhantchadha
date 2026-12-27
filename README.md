@@ -73,6 +73,24 @@ Benchmark across Neural Engine, GPU, and CPU with seeded inputs, percentiles, an
 ### Shipped apps
 
 <details>
+<summary><strong>FluxPress</strong> · Physics arcade game for iPhone</summary>
+
+Time each hammer strike to split bouncing balls in two. Charge Overdrive to split them in four, then chase a faster finish or a lower strike count.
+
+[FluxPress on the App Store](https://apps.apple.com/us/app/fluxpress/id6849710394)
+
+</details>
+
+<details>
+<summary><strong>Pluckback</strong> · Musical arcade game for iPhone</summary>
+
+Draw strings to keep fireflies in the air. Each bounce adds a note to a four-beat loop you can reshape as you play.
+
+[Pluckback on the App Store](https://apps.apple.com/us/app/pluckback/id6850037483)
+
+</details>
+
+<details>
 <summary><strong>Klyria</strong> · Clipboard for iPhone & iPad</summary>
 
 My clipboard app for iPhone and iPad, shipped on the App Store.
